@@ -1,0 +1,237 @@
+\documentclass[12pt,a4paper]{report}
+\usepackage[utf8]{inputenc}
+\usepackage{amsfonts}
+\usepackage{setspace}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{fancyhdr}
+\usepackage{geometry}
+\usepackage{ragged2e}
+\usepackage{color}
+\usepackage{biblatex}
+\usepackage{tabularx}
+
+\addbibresource{reference.bib}
+%\bibliographystyle{unsrtnat}
+%\bibliography{reference}
+
+\geometry{
+a4paper,
+total={210mm,297mm},
+left=1.15in,
+right=0.85in,
+top=1.0in,
+bottom=1.0in,
+}
+
+\begin{document}
+
+\pagestyle{empty}
+
+%%%%%%%%%%%%%%%%%%% Front Page  %%%%%%%%%%%%%%%%%%%%%%%
+\begin{center}
+{\large \textbf{Visvesvaraya Technological University, Belagavi – 590018.}}
+\begin{figure}[hbtp]
+\centering
+\includegraphics[width=2.3cm,height=3cm]{./pic/vtu}
+\end{figure}
+
+\textbf{PROJECT SYNOPSIS}
+\par
+\textbf{ON}
+\par
+\vspace{6pt}
+{\Large \textbf{Title of Project}}
+\par
+\vspace{12pt}
+\par
+\textit{\textbf{Submitted in partial fulfillment for the award of degree of }}
+\par
+\vspace{12pt}
+\large \textbf{BACHELOR OF ENGINEERING }
+\par
+\textbf{in}
+\par
+\large \textbf{ARTIFICIAL INTELLIGENCE \& MACHINE LEARNING}
+\par
+\vspace{12pt}
+\textit{\textbf{Submitted by}}
+
+\begin{center}
+\begin{tabular}{l@{\hspace{2cm}}r}
+\textbf{\large XYZ1  } & \textbf{USN1} \\
+\textbf{\large XYZ2 } & \textbf{USN2} \\
+\textbf{\large XYZ3 } & \textbf{USN3} \\
+\textbf{\large XYZ4 } & \textbf{USN4} \\
+\end{tabular}
+\end{center}
+
+\vspace{12pt}
+\textit{\textbf{Under the Guidance of}}
+\par
+\vspace{6pt}
+\textbf{Dr./Mr./Ms./Mrs Guide-Name }
+\par
+\vspace{2pt}
+\normalsize { Designation, Department of XYZ }
+\par
+\begin{figure}[hbtp]
+\centering
+\includegraphics[scale=0.6]{./pic/CEC-logo}\textbf{}
+\end{figure}
+\large \textbf{DEPTARTMENT OF ARTIFICIAL INTELLIGENCE \& MACHINE LEARNING}
+\par \Large \textbf{CANARA ENGINEERING COLLEGE}
+
+{\large{(Affiliated to VTU Belagavi, Recognized by AICTE)}}
+\par
+{\large \textbf{Sudhindra Nagar, Benjanapadavu, Mangaluru - 574219, Karnataka.}}
+\par 
+{\Large \textbf{A.Y 2024-25.}}
+\end{center}
+\newpage
+
+%%%%%%%%%%%%%%%%%%%%%%%%%% Certificate Page %%%%%%%%%%%%%%%
+
+\begin{center}
+\LARGE \textbf{CANARA ENGINEERING COLLEGE}
+\par
+
+\par \large{(Affiliated to VTU Belagavi, Recognized by AICTE)}
+\par \vspace{3pt}
+\large \textbf{Sudhindra Nagar, Benjanapadavu, Mangaluru - 574219, Karnataka.}
+\par \vspace{12pt}  
+\par
+\large \textbf{DEPARTMENT OF ARTIFICIAL INTELLIGENCE \& MACHINE LEARNING}
+\par
+\begin{figure}[hbtp]
+\centering
+\includegraphics[scale=0.5]{./pic/CEC-logo}
+\end{figure}
+
+
+{\Large \textbf{CERTIFICATE}}
+\end{center}
+\justifying
+\par
+\setstretch{1.2}
+\noindent 
+Certified that the Synopsis for project work entitled \textbf{``PROJ-TITLE''} is submitted by\vspace{2pt} 
+\par
+\noindent 
+\begin{center}
+\begin{tabular}{l@{\hspace{2cm}}r}
+\textbf{\large XYZ1  } & \textbf{USN1} \\
+\textbf{\large XYZ2 } & \textbf{USN2} \\
+\textbf{\large XYZ3 } & \textbf{USN3} \\
+\textbf{\large XYZ4 } & \textbf{USN4} \\
+\end{tabular}
+\end{center}
+\noindent
+the bonafide students of VI semester Artificial Intelligence \& Machine Learning in partial fulfillment for the award of Bachelor of Engineering in Artificial Intelligence \& Machine Learning of the Visvesvaraya Technological University, Belagavi during the year 2024-2025. It is certified that all corrections/suggestions indicated for Internal Assessment as indicated during internal assessment. The Synopsis has been approved as it satisfies the academic requirements in respect of project work-Phase I prescribed for the said degree. 
+
+\par
+\vspace{0.55in}
+\setstretch{1.15}
+
+\begin{tabularx}{0.95 \textwidth} { 
+   >{\raggedright\arraybackslash}X 
+   >{\centering\arraybackslash}X 
+   >{\raggedleft\arraybackslash}X  }
+     \textbf{Prof./Dr./Mr./Ms./Mrs Guide-Name} & \textbf{Dr. Sujatha M}&  \textbf{Prof. HOD Name}\\
+     Project Guide &  Project-Coordinator-AI\&ML & HOD \,\,\,\,\,\,\,\ \\
+\end{tabularx}
+
+
+
+\newpage
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%% Abstract %%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\pagestyle{plain}
+\setstretch{1.5}
+\pagenumbering{roman}
+\chapter*{Abstract}
+\addcontentsline{toc}{chapter}{\numberline{}Abstract}
+An abstract should be of 250-300 words indicating salient features of the work. Abstract represents a summarized report of the complete  project Synopsis in a very concise and informative format.
+\par
+Keywords : Keywords related to your project.
+\setstretch{1.2}
+
+\newpage
+
+%%%%%%%%%%%%%%%%%%%%% Headders and Footers %%%%%%%%%%%%%%%%%%%%%%
+
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\fontsize{10}{12} \selectfont PROJ-TITLE }
+\rhead{\fontsize{10}{12} \selectfont Chapter \thechapter}
+\lfoot{\fontsize{10}{12} \selectfont Department of DEPT-NAME, CEC, Sudhindra Nagar,Benjanapadavu,Mangaluru}
+\rfoot{\fontsize{10}{12} \selectfont Page \thepage}
+\renewcommand{\headrulewidth}{0.5pt}
+\renewcommand{\footrulewidth}{0.5pt}
+\pagenumbering{roman}
+\tableofcontents
+\clearpage
+\listoffigures 
+    \addcontentsline{toc}{section}{\textbf{List of Figures}}
+\listoftables
+
+\addcontentsline{toc}{section}{\textbf{List of Tables}}
+
+\clearpage
+
+%%%%%%%%%%%%%%%%%%%%%%% CHapetr 1:Introduction %%%%%%%%%%%%%%%%%%%%%
+
+\setstretch{1.2}
+\pagenumbering{arabic}
+\pagebreak
+
+\par
+\chapter{Introduction}
+ Paragraphs....
+ cite the referred articles, book or proceedings \cite{govindaraj2020online}
+
+\chapter{Motivation and Problem statement }
+  Paragraphs....
+
+\section{Objectives}
+Obj1 to Objn
+\section{Scope and limitations}
+Paragraphs....
+
+\chapter{Proposed Methodology}
+Methodology Block Diagram
+
+\section{Relevance and Type}
+Paragraphs....
+
+\chapter{Resource Requirements}
+Hardware and software, materials, labour, equipments, tools etc.
+
+\section{Applications} 
+mention the areas where the project finds application.
+
+\section{Budget}
+finance required for completing the project work including the report.
+
+\chapter{Time schedule} 
+Month-wise Time schedule of activities giving milestones from starting of project in 6th sem to end of project in 7th sem
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%% References %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newpage
+\pagestyle{plain}
+\renewcommand{\bibname}{References}
+\addcontentsline{toc}{chapter}{References}
+\printbibliography
+
+%%%%%%%%%%%%%%%%%%%%%%% References %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+%\bibliographystyle{unsrt}
+%\bibliography{reference}
+\end{document}
